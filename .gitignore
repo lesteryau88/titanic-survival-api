@@ -1,0 +1,7 @@
+# Training writes artifacts here; the copy the API ships with lives in serving/models/
+training/models/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
