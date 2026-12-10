@@ -21,7 +21,7 @@ docker pull lesteryau88/titanic-survival-api:latest
 docker run -p 8000:8000 lesteryau88/titanic-survival-api:latest
 ```
 
-The published image is `v1.0`, built before the fixes described below; build from source to get them.
+`latest` and `v1.1` include the fixes described below; `v1.0` is the original course version.
 
 Then open **http://localhost:8000/docs** for interactive Swagger documentation.
 
